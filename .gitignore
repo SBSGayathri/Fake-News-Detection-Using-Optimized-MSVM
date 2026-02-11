@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+
+venv/
+env/
+
+db.sqlite3
+*.log
+
+model/*.hdf5
+model/*.pckl
+model/*.npy
+
+.vscode/
+Thumbs.db
